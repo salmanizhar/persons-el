@@ -2,6 +2,7 @@ import Link from "next/link";
 import { FaqSection } from "@/components/faq-section";
 import { Arrow } from "@/components/icons";
 import { QuoteSection } from "@/components/quote-section";
+import { ReviewSection } from "@/components/review-section";
 import { faqContent } from "@/lib/faq";
 import { getFacebookPosts } from "@/lib/facebook";
 import { getInstagramPosts } from "@/lib/instagram";
@@ -253,7 +254,8 @@ export default async function Home() {
             ))}
           </div>
         </div>
-      </section>{" "}
+      </section>
+      <ReviewSection />
       <QuoteSection />
       <FaqSection content={faqContent.home} />
     </>

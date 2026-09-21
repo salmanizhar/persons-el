@@ -10,6 +10,7 @@ export const site = {
   city: "Helsingborg",
   instagramHandle: "@perssons_el",
   instagramUrl: "https://www.instagram.com/perssons_el/",
+  recoUrl: "https://www.reco.se/perssons-el-odakra",
   facebookUrl: process.env.NEXT_PUBLIC_FACEBOOK_URL || "",
 };
 

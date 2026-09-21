@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { site } from "@/lib/site";
 import { QuoteForm } from "./quote-form";
 
@@ -27,14 +28,30 @@ export function QuoteSection() {
           </div>
           <div className="quote-review">
             <p>Har vi redan hjälpt dig?</p>
-            <a
-              className="trustpilot-compact-link"
-              href="https://se.trustpilot.com/review/personsel.se"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Lämna omdöme på <span>Trustpilot</span>
-            </a>
+            <div className="review-links">
+              <a
+                className="reco-compact-link"
+                href={site.recoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Image
+                  src="/images/reco-icon.svg"
+                  alt=""
+                  width={16}
+                  height={18}
+                />
+                Lämna omdöme på <span>Reco</span>
+              </a>
+              <a
+                className="trustpilot-compact-link"
+                href="https://se.trustpilot.com/review/personsel.se"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Lämna omdöme på <span>Trustpilot</span>
+              </a>
+            </div>
           </div>
         </div>
         <QuoteForm />

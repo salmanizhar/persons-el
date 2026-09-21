@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { FacebookIcon, InstagramIcon } from "@/components/icons";
 import { site } from "@/lib/site";
 
@@ -37,6 +38,21 @@ export function Footer() {
                 <FacebookIcon />
               </span>
             )}
+            <a
+              className="footer-review-link footer-reco-link"
+              href={site.recoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Lämna omdöme om Perssons El på Reco"
+            >
+              <Image
+                src="/images/reco-icon.svg"
+                alt=""
+                width={16}
+                height={18}
+              />
+              Reco
+            </a>
             <a
               className="footer-review-link"
               href="https://se.trustpilot.com/review/personsel.se"

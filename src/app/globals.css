@@ -900,6 +900,19 @@ select:focus-visible {
   font-size: 0.88rem;
   overflow-wrap: anywhere;
 }
+.customer-reviews {
+  background: #fff;
+}
+.reco-review-widget {
+  display: block;
+  width: 100%;
+  height: 225px;
+  border: 0;
+  overflow: hidden;
+}
+.reviews-profile-link {
+  margin-top: 24px;
+}
 .quote-review {
   border-top: 1px solid #345466;
   margin-top: 34px;
@@ -916,6 +929,12 @@ select:focus-visible {
   margin: 0 0 12px;
   text-transform: uppercase;
 }
+.review-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.reco-compact-link,
 .trustpilot-compact-link {
   align-items: center;
   background: rgba(255, 255, 255, 0.72);
@@ -945,6 +964,22 @@ select:focus-visible {
 .trustpilot-compact-link:hover {
   background: #fff;
   border-color: #00b67a;
+  transform: translateY(-1px);
+}
+.reco-compact-link {
+  border-color: #3096d0;
+}
+.reco-compact-link img {
+  flex-shrink: 0;
+}
+.reco-compact-link span {
+  color: #1974a5;
+}
+.reco-compact-link:hover,
+.reco-compact-link:focus-visible {
+  background: #fff;
+  border-color: #3096d0;
+  box-shadow: 0 0 0 1px #3096d0;
   transform: translateY(-1px);
 }
 .legal-page h1 {
@@ -3156,6 +3191,19 @@ body h3,
 .footer-socials .footer-review-link:hover,
 .footer-socials .footer-review-link:focus-visible {
   color: #00b67a;
+}
+.footer-socials .footer-reco-link {
+  gap: 5px;
+}
+.footer-socials .footer-reco-link img {
+  flex-shrink: 0;
+}
+.footer-socials .footer-reco-link::before {
+  content: none;
+}
+.footer-socials .footer-reco-link:hover,
+.footer-socials .footer-reco-link:focus-visible {
+  color: #63b7e7;
 }
 
 /* FAQ readability refinement */
