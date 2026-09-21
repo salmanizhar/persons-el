@@ -17,21 +17,23 @@ export function ReviewSection() {
             Reco.
           </p>
         </div>
-        <iframe
-          className="reco-review-widget"
-          src="https://widget.reco.se/v2/venues/6077052/horizontal/xlarge?inverted=false&border=false&lang=sv"
-          title="Perssons Elservice AB – Omdömen på Reco"
-          height="225"
-          loading="lazy"
-        />
-        <a
-          className="text-link reviews-profile-link"
-          href={site.recoUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Läs alla omdömen på Reco <span aria-hidden="true">↗</span>
-        </a>
+        <div className="reviews-panel">
+          <iframe
+            className="reco-review-widget"
+            src="https://widget.reco.se/v2/venues/6077052/horizontal/xlarge?inverted=false&border=false&lang=sv"
+            title="Perssons Elservice AB – Omdömen på Reco"
+            height="225"
+            loading="lazy"
+          />
+          <a
+            className="text-link reviews-profile-link"
+            href={site.recoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Läs alla omdömen på Reco <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
     </section>
   );
