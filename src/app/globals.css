@@ -1862,6 +1862,8 @@ select:focus-visible {
 }
 
 .footer-bottom {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
@@ -1889,6 +1891,8 @@ select:focus-visible {
   color: #fff;
 }
 .footer-word {
+  pointer-events: none;
+  user-select: none;
   position: absolute;
   left: 50%;
   bottom: 12px;
