@@ -1862,13 +1862,31 @@ select:focus-visible {
 }
 
 .footer-bottom {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
   border-top: 1px solid #274454;
   margin-top: 48px;
   padding-top: 22px;
   font-size: 0.72rem;
   color: #78909c;
+}
+.footer-bottom > p:last-child {
+  text-align: right;
+}
+.footer-partnership {
+  text-align: center;
+}
+.footer-partnership a {
+  cursor: pointer;
+  color: #d9e0f3;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.footer-partnership a:hover,
+.footer-partnership a:focus-visible {
+  color: #fff;
 }
 .footer-word {
   position: absolute;
@@ -1910,11 +1928,6 @@ select:focus-visible {
     gap: 6px;
     font-size: 0.7rem;
     white-space: nowrap;
-  }
-  .footer-bottom {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 4px;
   }
   .site-footer {
     padding-bottom: 105px;
@@ -2719,18 +2732,18 @@ body h3,
 /* Keep mobile footer metadata and watermark inside the viewport. */
 @media (max-width: 700px) {
   .footer-bottom {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    font-size: 0.62rem;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 8px;
+    font-size: 0.72rem;
+    text-align: center;
   }
   .footer-bottom p {
     margin: 0;
-    white-space: nowrap;
+    white-space: normal;
   }
   .footer-bottom p:last-child {
-    text-align: right;
+    text-align: center;
   }
   .site-footer .footer-word {
     width: calc(100% - 32px);

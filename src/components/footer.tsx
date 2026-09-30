@@ -87,6 +87,9 @@ export function Footer() {
       </div>
       <div className="shell footer-bottom">
         <p>© {new Date().getFullYear()} Perssons El</p>
+        <p className="footer-partnership">
+          I samarbete med <a href="https://bilregistret.ai/">Bilregistret</a>
+        </p>
         <p>Rätt kopplat. Från början.</p>
       </div>
       <p className="footer-word" aria-hidden="true" lang="sv" translate="no">
